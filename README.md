@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently working on my personal portfolio website.<br>I'm looking to collaborate on Machine Learning and Development based projects.<br>I'm looking for help with exploring the open source contributions field.<br>I'm currently learning and exploring AI-ML field in depth.<br>Ask me about anything.<br>Fun fact is that my nickname is SHADOW OF INFINITY.
+I'm currently working on my personal portfolio website.<br>I'm always down to team up for open-source contributions, Hackathons, and impactful ML/Dev projects.<br>Ask me about anything.<br>Cool nickname: SHADOW OF INFINITY.
 
 
 ## 🌐 Socials:
