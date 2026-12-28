@@ -59,7 +59,7 @@ function wrap(str, length) {
 function project(mode, repo, i, height) {
   const { text, fg, ink, muted, ramp, svg } = card(mode, 630, height)
   const { name, description, language, tags, url } = repo
-  let body = mark(['chart','orbit','signal','chat'][i], 36, 35, 6, ink)
+  let body = mark(repo.icon ?? 'projects', 36, 35, 6, ink)
     + group(text(98, 66, 29, name, fg, { bold: true, max: 438 }), 210)
     + mark('arrow', 566, 39, 4, muted, 390)
   wrap(description, 40).forEach((line, j) => {

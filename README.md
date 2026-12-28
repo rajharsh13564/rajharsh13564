@@ -31,13 +31,13 @@ Run npm ci, npm run fetch, npm run render, then npm run preview.
 </p>
 
 <p align="center">
-  <a href="https://github.com/rajharsh13564/FinancePilot-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-1-dark.svg"><img src="./profile/cards/project-1-light.svg" width="49%" alt="FinancePilot-AI. Compare financial research from AI agents with calculated risk metrics. Python · Gemini, Agents, ML"></picture></a>
-  <a href="https://github.com/rajharsh13564/Eridians_V2"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-2-dark.svg"><img src="./profile/cards/project-2-light.svg" width="49%" alt="Eridians_V2. Spot possible exoplanets in NASA light curves and filter out false positives. Jupyter Notebook · XGBoost, TESS"></picture></a>
+  <a href="https://github.com/rajharsh13564/Eridians_V2"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-1-dark.svg"><img src="./profile/cards/project-1-light.svg" width="49%" alt="Eridians_V2. Spot possible exoplanets in NASA light curves and filter out false positives. Jupyter Notebook · XGBoost, TESS"></picture></a>
+  <a href="https://github.com/rajharsh13564/FinancePilot-AI"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-2-dark.svg"><img src="./profile/cards/project-2-light.svg" width="49%" alt="FinancePilot-AI. Compare financial research from AI agents with calculated risk metrics. Python · Gemini, Agents, ML"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/rajharsh13564/gaia_records"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-3-dark.svg"><img src="./profile/cards/project-3-light.svg" width="49%" alt="gaia_records. Play back fictional signals from the three stars of Orion’s Belt in a retro terminal. HTML · Audio, CSS, Sci-fi"></picture></a>
-  <a href="https://github.com/rajharsh13564/Roastathon_RoastGPT"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-4-dark.svg"><img src="./profile/cards/project-4-light.svg" width="49%" alt="Roastathon_RoastGPT. Pick a roast style and let Gemini poke fun at your questions in a chat window. JavaScript · Gemini, Vite"></picture></a>
+  <a href="https://github.com/rajharsh13564/gaia_records"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-3-dark.svg"><img src="./profile/cards/project-3-light.svg" width="49%" alt="gaia_records. Tune in to fictional signals from Orion’s Belt on the ORION-77 website. HTML · Astronomy, Audio, CSS"></picture></a>
+  <a href="https://github.com/rajharsh13564/c-cell"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-4-dark.svg"><img src="./profile/cards/project-4-light.svg" width="49%" alt="c-cell. Find events, explore clubs and catch up on campus news at LNMIIT. Dart · Flutter, Firebase, Fork"></picture></a>
 </p>
 
 <p align="center">

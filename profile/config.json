@@ -22,32 +22,36 @@
   ],
   "projects": [
     {
-      "name": "FinancePilot-AI",
-      "url": "https://github.com/rajharsh13564/FinancePilot-AI",
-      "description": "Compare financial research from AI agents with calculated risk metrics.",
-      "language": "Python",
-      "tags": ["Gemini", "Agents", "ML"]
-    },
-    {
       "name": "Eridians_V2",
+      "icon": "orbit",
       "url": "https://github.com/rajharsh13564/Eridians_V2",
       "description": "Spot possible exoplanets in NASA light curves and filter out false positives.",
       "language": "Jupyter Notebook",
       "tags": ["XGBoost", "TESS"]
     },
     {
-      "name": "gaia_records",
-      "url": "https://github.com/rajharsh13564/gaia_records",
-      "description": "Play back fictional signals from the three stars of Orion’s Belt in a retro terminal.",
-      "language": "HTML",
-      "tags": ["Audio", "CSS", "Sci-fi"]
+      "name": "FinancePilot-AI",
+      "icon": "chart",
+      "url": "https://github.com/rajharsh13564/FinancePilot-AI",
+      "description": "Compare financial research from AI agents with calculated risk metrics.",
+      "language": "Python",
+      "tags": ["Gemini", "Agents", "ML"]
     },
     {
-      "name": "Roastathon_RoastGPT",
-      "url": "https://github.com/rajharsh13564/Roastathon_RoastGPT",
-      "description": "Pick a roast style and let Gemini poke fun at your questions in a chat window.",
-      "language": "JavaScript",
-      "tags": ["Gemini", "Vite"]
+      "name": "gaia_records",
+      "icon": "signal",
+      "url": "https://github.com/rajharsh13564/gaia_records",
+      "description": "Tune in to fictional signals from Orion’s Belt on the ORION-77 website.",
+      "language": "HTML",
+      "tags": ["Astronomy", "Audio", "CSS"]
+    },
+    {
+      "name": "c-cell",
+      "icon": "campus",
+      "url": "https://github.com/rajharsh13564/c-cell",
+      "description": "Find events, explore clubs and catch up on campus news at LNMIIT.",
+      "language": "Dart",
+      "tags": ["Flutter", "Firebase", "Fork"]
     }
   ],
   "links": {
