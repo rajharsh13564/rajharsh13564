@@ -1,0 +1,59 @@
+{
+  "username": "rajharsh13564",
+  "name": "Harsh",
+  "role": "Software engineer building web and ML tools",
+  "location": "Jaipur, India",
+  "photo": {
+    "source": "github",
+    "centerX": 0.5,
+    "centerY": 0.5,
+    "zoom": 1,
+    "backgroundTolerance": 28
+  },
+  "about": [
+    { "message": "build: turn my profile into pixel art", "date": "today" },
+    { "message": "learn: animate SVGs with CSS keyframes", "date": "this week" },
+    { "message": "docs: publish a hands-on Git workshop", "date": "Nov 2026" },
+    { "message": "init: build RoastGPT for Roastathon", "date": "Nov 2025" }
+  ],
+  "stack": [
+    "Python", "TypeScript", "JavaScript", "Rust", "Go", "C++", "HTML5", "CSS",
+    "React", "Tailwind CSS", "FastAPI", "PostgreSQL", "PyTorch", "scikit-learn", "Git", "Figma"
+  ],
+  "projects": [
+    {
+      "name": "FinancePilot-AI",
+      "url": "https://github.com/rajharsh13564/FinancePilot-AI",
+      "description": "Compare financial research from AI agents with calculated risk metrics.",
+      "language": "Python",
+      "tags": ["Gemini", "Agents", "ML"]
+    },
+    {
+      "name": "Eridians_V2",
+      "url": "https://github.com/rajharsh13564/Eridians_V2",
+      "description": "Spot possible exoplanets in NASA light curves and filter out false positives.",
+      "language": "Jupyter Notebook",
+      "tags": ["XGBoost", "TESS"]
+    },
+    {
+      "name": "gaia_records",
+      "url": "https://github.com/rajharsh13564/gaia_records",
+      "description": "Play back fictional signals from the three stars of Orion’s Belt in a retro terminal.",
+      "language": "HTML",
+      "tags": ["Audio", "CSS", "Sci-fi"]
+    },
+    {
+      "name": "Roastathon_RoastGPT",
+      "url": "https://github.com/rajharsh13564/Roastathon_RoastGPT",
+      "description": "Pick a roast style and let Gemini poke fun at your questions in a chat window.",
+      "language": "JavaScript",
+      "tags": ["Gemini", "Vite"]
+    }
+  ],
+  "links": {
+    "Instagram": "https://instagram.com/itz_harsh_9000",
+    "GitHub": "https://github.com/rajharsh13564",
+    "LinkedIn": "https://linkedin.com/in/harsh-kumar-5819b4374",
+    "Email": "mailto:rajharsh3871@gmail.com"
+  }
+}
