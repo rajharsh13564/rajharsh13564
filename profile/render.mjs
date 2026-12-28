@@ -58,7 +58,7 @@ function wrap(str, length) {
 
 function project(mode, repo, i, height) {
   const { text, fg, ink, muted, ramp, svg } = card(mode, 630, height)
-  const { name, description, language, tags, url } = repo
+  const { name, description, language = '', tags, url } = repo
   let body = mark(repo.icon ?? 'projects', 36, 35, 6, ink)
     + group(text(98, 66, 29, name, fg, { bold: true, max: 438 }), 210)
     + mark('arrow', 566, 39, 4, muted, 390)
@@ -67,15 +67,19 @@ function project(mode, repo, i, height) {
   })
   const y = height - 51
   const unit = Math.min(12, (558 - 35 - 36 * tags.length) / (language.length + tags.join('').length))
-  body += group(rect(36, y - 13, 15, 15, ink)
-    + text(62, y, unit / .6, language, fg), 760)
-  let x = 62 + language.length * unit + 22
+  let x = 36
+  if (language) {
+    body += group(rect(x, y - 13, 15, 15, ink)
+      + text(x + 26, y, unit / .6, language, fg), 760)
+    x += 48 + language.length * unit
+  }
   tags.forEach((tag,j) => {
     const w = unit * tag.length + 24
     body += group(rect(x, y - 27, w, 39, ramp[0], 8) + text(x + 12, y, unit / .6, tag, ink), 870 + j * 140, 'p')
     x += w + 10
   })
-  const alt = `${name}. ${description} ${language} · ${tags.join(', ')}`
+  const details = [language, tags.join(', ')].filter(Boolean).join(' · ')
+  const alt = `${name}. ${description} ${details}`
   return { id: 'project-' + (i + 1), alt, image: svg(body, alt), url }
 }
 

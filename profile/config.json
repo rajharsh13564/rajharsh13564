@@ -38,12 +38,12 @@
       "tags": ["Gemini", "Agents", "ML"]
     },
     {
-      "name": "gaia_records",
-      "icon": "signal",
-      "url": "https://github.com/rajharsh13564/gaia_records",
-      "description": "Tune in to fictional signals from Orion’s Belt on the ORION-77 website.",
-      "language": "HTML",
-      "tags": ["Astronomy", "Audio", "CSS"]
+      "name": "Astro_Website",
+      "icon": "star",
+      "url": "https://github.com/rajharsh13564/Astro_Website",
+      "description": "Browse the source code and commit history for the Astro website.",
+      "language": "",
+      "tags": ["Website", "GitHub"]
     },
     {
       "name": "c-cell",

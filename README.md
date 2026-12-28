@@ -36,7 +36,7 @@ Run npm ci, npm run fetch, npm run render, then npm run preview.
 </p>
 
 <p align="center">
-  <a href="https://github.com/rajharsh13564/gaia_records"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-3-dark.svg"><img src="./profile/cards/project-3-light.svg" width="49%" alt="gaia_records. Tune in to fictional signals from Orion’s Belt on the ORION-77 website. HTML · Astronomy, Audio, CSS"></picture></a>
+  <a href="https://github.com/rajharsh13564/Astro_Website"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-3-dark.svg"><img src="./profile/cards/project-3-light.svg" width="49%" alt="Astro_Website. Browse the source code and commit history for the Astro website. Website, GitHub"></picture></a>
   <a href="https://github.com/rajharsh13564/c-cell"><picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-4-dark.svg"><img src="./profile/cards/project-4-light.svg" width="49%" alt="c-cell. Find events, explore clubs and catch up on campus news at LNMIIT. Dart · Flutter, Firebase, Fork"></picture></a>
 </p>
 
