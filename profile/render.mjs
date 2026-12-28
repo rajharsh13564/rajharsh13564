@@ -1,28 +1,9 @@
 import { makePreview } from './preview.mjs'
-import { createHash } from 'node:crypto'
 import { mkdir, readFile, writeFile } from 'node:fs/promises'
-import { card, escape, group, logo, mark, motion, pixel, rect } from './svg.mjs'
+import { card, escape, group, logo, mark, pixel, rect } from './svg.mjs'
 import { header, portrait } from './header.mjs'
-import { activity, languages, stats, streak } from './activity.mjs'
-
-function about(mode, entries) {
-  const { heading, text, fg, ink, ramp, muted, svg } = card(mode, 1280, 106 + 63 * entries.length)
-  let body = heading('log', 'About me', '$ git log --graph')
-  entries.forEach(({ message, date }, i) => {
-    const y = 124 + i * 63
-    const hash = createHash('sha1').update(message).digest('hex').slice(0, 7)
-    const delay = 140 + 420 * i
-    if (i) body += rect(53, y - 61, 5, 50, ramp[2], 1, motion(delay - 280, 'draw'))
-    body += pixel(44, y - 20, 23, i ? ramp[2] : ink, delay)
-    const tag = i ? '' : text(242, y, 23, '(HEAD -> main)', ink, { bold: true })
-    const x = i ? 242 : 463
-    body += group(text(95, y, 27, hash, ink) + tag
-      + text(x, y, 26, message, fg, { max: 1058 - x })
-      + text(1241, y, 24, date, muted, { align: 'end', max: 162 }), delay + 100)
-  })
-  const alt = 'About me. ' + entries.map(e => `${e.date} — ${e.message}`).join('. ')
-  return { id: 'about', alt, image: svg(body, alt) }
-}
+import { activity, sampleData, languages, stats, streak } from './activity.mjs'
+import { recentActivity } from './recent-activity.mjs'
 
 function stack(mode, items) {
   const { heading, text, fg, ink, ramp, edge, svg } = card(mode, 1280, 118 + 152 * Math.ceil(items.length / 8))
@@ -105,7 +86,8 @@ function footer(mode) {
   return { id: 'footer', alt, image: svg(body, alt) }
 }
 
-function layout(mode, config, data, grid) {
+function layout(mode, config, snapshot, grid) {
+  const data = snapshot.stats ? snapshot : sampleData()
   const { projects, links, stack: tools } = config
   if (projects.length !== 4 || Object.keys(links).length !== 4) throw new Error('Set four projects and four links.')
   if (!tools.length || tools.length > 16) throw new Error('Choose 1 to 16 stack items.')
@@ -113,7 +95,7 @@ function layout(mode, config, data, grid) {
   const repos = projects.map((repo,i) => project(mode, repo, i, height))
   return [
     [header(mode, config, grid)],
-    [about(mode, config.about)],
+    [recentActivity(mode, snapshot)],
     [stack(mode, tools)],
     [stats(mode, data), languages(mode, data)],
     [streak(mode, data)],
@@ -160,5 +142,6 @@ for (const mode of ['light', 'dark']) {
     await writeFile(new URL('../README.md', import.meta.url), markdown)
     await makePreview(markdown)
   }
-  console.log(`Rendered ${rows.flat().length} ${mode} cards with ${data.sample ? 'sample' : 'GitHub'} data.`)
+  const feed = Array.isArray(data.feed) ? 'GitHub' : 'sample'
+  console.log(`Rendered ${rows.flat().length} ${mode} cards with ${feed} activity and ${data.stats ? 'GitHub' : 'sample'} stats.`)
 }

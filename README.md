@@ -10,7 +10,7 @@ Run npm ci, npm run fetch, npm run render, then npm run preview.
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg"><img src="./profile/cards/about-light.svg" width="100%" alt="About me. today — build: turn my profile into pixel art. this week — learn: animate SVGs with CSS keyframes. Nov 2026 — docs: publish a hands-on Git workshop. Nov 2025 — init: build RoastGPT for Roastathon"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg"><img src="./profile/cards/about-light.svg" width="100%" alt="Recent public activity. 51 days ago — rajharsh13564/letter (7da996a) Rename to index.html and fix file links. 51 days ago — rajharsh13564/letter (repo) Created a public repository. 53 days ago — rajharsh13564/xgboost (fork) Forked a public repository. 55 days ago — rajharsh13564/gdg_git_workshop (c78451b) Harsh's Token of Welcome"></picture>
 </p>
 
 <p align="center">

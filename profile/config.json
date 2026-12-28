@@ -10,12 +10,6 @@
     "zoom": 1,
     "backgroundTolerance": 28
   },
-  "about": [
-    { "message": "build: turn my profile into pixel art", "date": "today" },
-    { "message": "learn: animate SVGs with CSS keyframes", "date": "this week" },
-    { "message": "docs: publish a hands-on Git workshop", "date": "Nov 2026" },
-    { "message": "init: build RoastGPT for Roastathon", "date": "Nov 2025" }
-  ],
   "stack": [
     "Python", "TypeScript", "JavaScript", "Rust", "Go", "C++", "HTML5", "CSS",
     "React", "Tailwind CSS", "FastAPI", "PostgreSQL", "PyTorch", "scikit-learn", "Git", "Figma"

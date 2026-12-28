@@ -7,7 +7,7 @@ const shortDate = (date, year = false) => new Date(date).toLocaleDateString('en-
   timeZone: 'UTC', month: 'short', day: 'numeric', year: year ? 'numeric' : undefined,
 })
 
-function sampleData() {
+export function sampleData() {
   // A fixed fixture keeps offline renders reproducible. Derive its totals
   // and streaks from the cells shown on the calendar.
   const rand = random(512)
@@ -33,7 +33,7 @@ export async function activity(username) {
   } catch (error) {
     if (error.code !== 'ENOENT') throw error
   }
-  return sampleData()
+  return {}
 }
 
 // Largest remainders give the 100 cells and the labels exactly the same split.

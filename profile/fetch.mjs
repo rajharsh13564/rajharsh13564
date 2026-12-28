@@ -1,4 +1,5 @@
 import { mkdir, readFile, rename, rm, writeFile } from 'node:fs/promises'
+import { fetchFeed } from './feed.mjs'
 
 const levels = ['NONE', 'FIRST_QUARTILE', 'SECOND_QUARTILE', 'THIRD_QUARTILE', 'FOURTH_QUARTILE']
 const languageFields = `
@@ -9,11 +10,28 @@ const languageFields = `
 const profileQuery = `
   query Profile($login: String!, $from: DateTime!, $to: DateTime!, $after: String, $first: Boolean!) {
     user(login: $login) {
+      id
       followers @include(if: $first) { totalCount }
+      pullRequests(first: 20, orderBy: {field: UPDATED_AT, direction: DESC}) @include(if: $first) {
+        nodes { number title createdAt mergedAt mergeCommit { oid } repository { nameWithOwner visibility } }
+      }
+      issues(first: 12, orderBy: {field: CREATED_AT, direction: DESC}) @include(if: $first) {
+        nodes { number title createdAt repository { nameWithOwner visibility } }
+      }
       contributionsCollection(from: $from, to: $to) @include(if: $first) {
         totalCommitContributions
         totalPullRequestContributions
         totalIssueContributions
+        commitContributionsByRepository(maxRepositories: 25) {
+          repository { id visibility }
+          contributions(first: 1) { nodes { occurredAt } }
+        }
+        pullRequestReviewContributions(first: 12) {
+          nodes {
+            isRestricted occurredAt repository { nameWithOwner visibility }
+            pullRequest { number title }
+          }
+        }
         contributionCalendar {
           totalContributions
           weeks { contributionDays { date contributionCount contributionLevel } }
@@ -24,6 +42,10 @@ const profileQuery = `
         pageInfo { hasNextPage endCursor }
         nodes {
           id
+          nameWithOwner
+          visibility
+          createdAt
+          pushedAt
           isFork
           stargazerCount
           languages(first: 100) { ${languageFields} }
@@ -74,10 +96,12 @@ export async function fetchProfile(username, token, request = fetch, now = new D
 
   // Count all owned public repositories, but don't attribute forks' code or stars.
   const languages = Object.create(null)
+  const owned = []
   let stars = 0
   let repos = user.repositories
   while (true) {
     for (const repo of repos.nodes) {
+      owned.push(repo)
       if (repo.isFork) continue
       stars += repo.stargazerCount
       let page = repo.languages
@@ -103,7 +127,8 @@ export async function fetchProfile(username, token, request = fetch, now = new D
     repos: user.repositories.totalCount,
     followers: user.followers.totalCount,
   }
-  return { username, asOf: range.to.slice(0, 10), calendar, total, stats, languages }
+  const feed = await fetchFeed(user, owned, range, graphql)
+  return { username, asOf: range.to.slice(0, 10), calendar, total, stats, languages, feed }
 }
 
 export async function main(token = process.env.GITHUB_TOKEN?.trim()) {

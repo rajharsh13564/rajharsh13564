@@ -12,8 +12,13 @@ test('a full year of activity and paginated public repos, excluding forks from s
   const last = { hasNextPage: false }
   const language = (name, size) => ({ node: { name }, size })
   const user = {
+    id: 'author-id',
     followers: { totalCount: 4 },
+    issues: { nodes: [] },
+    pullRequests: { nodes: [] },
     contributionsCollection: {
+      pullRequestReviewContributions: { nodes: [] },
+      commitContributionsByRepository: [],
       totalCommitContributions: 9,
       totalPullRequestContributions: 2,
       totalIssueContributions: 1,
@@ -40,8 +45,14 @@ test('a full year of activity and paginated public repos, excluding forks from s
     { user },
     { node: { languages: { edges: [language('CSS', 80)], pageInfo: last } } },
     { user: { repositories: { pageInfo: last, nodes: [
-      { id: 'c', isFork: false, stargazerCount: 7, languages: { edges: [language('Java', 30)], pageInfo: last } },
+      { id: 'c', nameWithOwner: 'example/demo', visibility: 'PUBLIC', createdAt: '2024-02-12T04:00:00Z',
+        pushedAt: '2024-03-01T00:00:00Z', isFork: false, stargazerCount: 7,
+        languages: { edges: [language('Java', 30)], pageInfo: last } },
     ] } } },
+    { nodes: [{ visibility: 'PUBLIC', nameWithOwner: 'example/demo',
+      defaultBranchRef: { target: { history: { nodes: [
+        { oid: 'edcba01234', messageHeadline: 'Add examples', committedDate: '2024-03-01T00:00:00Z' },
+      ] } } } }] },
   ]
   const calls = []
   const request = async (url, options) => {
@@ -59,6 +70,13 @@ test('a full year of activity and paginated public repos, excluding forks from s
   assert.deepEqual(calls[1].variables, { id: 'b', after: 'nextLang' })
   assert.equal(calls[2].variables.after, 'nextRepo')
   assert.equal(calls[2].variables.first, false)
+  assert.match(calls[3].query, /history\(first: 4, author: \{id: \$author\}/)
+  assert.equal(calls[3].variables.author, 'author-id')
+  assert.deepEqual(calls[3].variables.ids, ['c'])
+  assert.deepEqual(result.feed, [
+    { kind: 'commit', repo: 'example/demo', sha: 'edcba01234', title: 'Add examples', at: '2024-03-01T00:00:00Z' },
+    { kind: 'repo', repo: 'example/demo', at: '2024-02-12T04:00:00Z' },
+  ])
   assert.equal(result.username, 'example')
   assert.equal(result.asOf, '2024-03-03')
   assert.equal(result.total, 12)
