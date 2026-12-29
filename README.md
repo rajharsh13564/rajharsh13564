@@ -10,7 +10,7 @@ Run npm ci, npm run fetch, npm run render, then npm run preview.
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg"><img src="./profile/cards/about-light.svg" width="100%" alt="Recent public activity. today — rajharsh13564/rajharsh13564 (65cc9ca) Build the animated Git log from recent public GitHub activity. today — rajharsh13564/rajharsh13564 (8c03fbc) Link the third project card to Astro_Website. today — rajharsh13564/rajharsh13564 (2000638) Feature Eridians, FinancePilot, the Orion site and the c-cell fork. today — rajharsh13564/rajharsh13564 (41e81ae) Build a light and dark animated SVG profile with daily GitHub updates"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg"><img src="./profile/cards/about-light.svg" width="100%" alt="Recent public activity. yesterday — rajharsh13564/rajharsh13564 (65cc9ca) Build the animated Git log from recent public GitHub activity. yesterday — rajharsh13564/rajharsh13564 (8c03fbc) Link the third project card to Astro_Website. yesterday — rajharsh13564/rajharsh13564 (2000638) Feature Eridians, FinancePilot, the Orion site and the c-cell fork. yesterday — rajharsh13564/rajharsh13564 (41e81ae) Build a light and dark animated SVG profile with daily GitHub updates"></picture>
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@ Run npm ci, npm run fetch, npm run render, then npm run preview.
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><img src="./profile/cards/streak-light.svg" width="100%" alt="194 contributions (Dec 29, 2025 – Dec 28, 2026). Current streak: 1 days (Dec 28, 2026). Longest: 7 days (Jun 21 – Jun 27, 2026)."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><img src="./profile/cards/streak-light.svg" width="100%" alt="194 contributions (Dec 30, 2025 – Dec 29, 2026). Current streak: 1 days (Dec 28, 2026). Longest: 7 days (Jun 21 – Jun 27, 2026)."></picture>
 </p>
 
 <p align="center">
