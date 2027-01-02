@@ -10,7 +10,7 @@ Run npm ci, npm run fetch, npm run render, then npm run preview.
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg"><img src="./profile/cards/about-light.svg" width="100%" alt="Recent public activity. 4 days ago — rajharsh13564/rajharsh13564 (65cc9ca) Build the animated Git log from recent public GitHub activity. 4 days ago — rajharsh13564/rajharsh13564 (8c03fbc) Link the third project card to Astro_Website. 4 days ago — rajharsh13564/rajharsh13564 (2000638) Feature Eridians, FinancePilot, the Orion site and the c-cell fork. 4 days ago — rajharsh13564/rajharsh13564 (41e81ae) Build a light and dark animated SVG profile with daily GitHub updates"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg"><img src="./profile/cards/about-light.svg" width="100%" alt="Recent public activity. 5 days ago — rajharsh13564/rajharsh13564 (65cc9ca) Build the animated Git log from recent public GitHub activity. 5 days ago — rajharsh13564/rajharsh13564 (8c03fbc) Link the third project card to Astro_Website. 5 days ago — rajharsh13564/rajharsh13564 (2000638) Feature Eridians, FinancePilot, the Orion site and the c-cell fork. 5 days ago — rajharsh13564/rajharsh13564 (41e81ae) Build a light and dark animated SVG profile with daily GitHub updates"></picture>
 </p>
 
 <p align="center">
@@ -18,12 +18,12 @@ Run npm ci, npm run fetch, npm run render, then npm run preview.
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img src="./profile/cards/stats-light.svg" width="49%" alt="Commits: 175, PRs: 6, Issues: 0, Stars: 1, Repos: 17. Commits, pull requests and issues cover the past year. Stars exclude forks."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img src="./profile/cards/stats-light.svg" width="49%" alt="Commits: 173, PRs: 6, Issues: 0, Stars: 1, Repos: 17. Commits, pull requests and issues cover the past year. Stars exclude forks."></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><img src="./profile/cards/languages-light.svg" width="49%" alt="Languages by public non-fork code size. Jupyter Notebook 57%, Python 26%, JavaScript 10%, CSS 4%, Other 3%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><img src="./profile/cards/streak-light.svg" width="100%" alt="194 contributions (Jan 2, 2026 – Jan 1, 2027). Current streak: 0 days (No active days). Longest: 7 days (Jun 21 – Jun 27, 2026)."></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><img src="./profile/cards/streak-light.svg" width="100%" alt="191 contributions (Jan 3, 2026 – Jan 2, 2027). Current streak: 0 days (No active days). Longest: 7 days (Jun 21 – Jun 27, 2026)."></picture>
 </p>
 
 <p align="center">
